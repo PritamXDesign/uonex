@@ -976,7 +976,9 @@ button {
   position: relative;
   z-index: 2;
   width: 290px;
-  height: 345px;
+  height: 375px;
+  display: flex;
+  flex-direction: column;
   background: #0d0c16;
   border-radius: 40px 40px 0 0;
   border: 6px solid #2b2940;
@@ -984,7 +986,8 @@ button {
   padding: 14px 12px 0;
   box-shadow: 0 -10px 45px rgba(0, 0, 0, 0.5);
   transform: rotate(-4deg);
-  margin-bottom: -4px;
+  margin-bottom: -28px;
+  overflow: hidden;
 }
 
 .phone-notch {
@@ -993,10 +996,12 @@ button {
   background: #000000;
   border-radius: 999px;
   margin: 0 auto 10px;
+  flex-shrink: 0;
 }
 
 .phone-screen {
-  height: 100%;
+  flex: 1;
+  min-height: 0;
   background: #171628;
   border-radius: 22px 22px 0 0;
   overflow: hidden;
