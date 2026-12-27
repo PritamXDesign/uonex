@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UONEX. — The missing data layer for physical retail</title>
+  <meta name="description" content="UONEX builds the discovery and data layer for physical retail in India — live, intent-aware, and trust-verified." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="UONEX Home">
+        UONEX<span class="logo-dot">.</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#thesis">Discover</a>
+        <a href="#company">Brands</a>
+        <a href="#company">Stores</a>
+        <a href="#say-hello">Maps</a>
+        <button type="button" class="nav-dropdown-btn" aria-expanded="false">
+          Business
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <a href="#about" class="nav-active">
+          Company
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M4.5 3L7.5 6L4.5 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="search-trigger" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <a href="#say-hello" class="btn btn-lime btn-sm">
+          Get the app
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="#team" class="btn btn-outline-light btn-sm">Join the team</a>
+      </div>
+
+      <button type="button" class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section-dark" id="about">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow eyebrow-lime">ABOUT</p>
+          <h1 class="hero-title">
+            The missing<br />
+            data layer for<br />
+            <span class="text-lime">physical retail.</span>
+          </h1>
+          <p class="hero-subtitle">
+            E-commerce tells you how to buy online. Maps tell you where the store is. Nobody told you what’s actually on the shelf — until now.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#say-hello" class="btn btn-lime">
+              Get in touch
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#team" class="btn btn-outline-light">Join the team</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Physical retail discovery collage">
+          <!-- Orbital decorative rings -->
+          <svg class="hero-orbits" viewBox="0 0 560 480" fill="none" aria-hidden="true">
+            <ellipse cx="290" cy="240" rx="225" ry="185" stroke="rgba(255,255,255,0.14)" stroke-width="1" stroke-dasharray="4 6" />
+            <ellipse cx="290" cy="240" rx="165" ry="215" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="3 7" transform="rotate(-18 290 240)" />
+            <circle cx="96" cy="116" r="3" fill="rgba(217,255,59,0.6)" />
+            <circle cx="485" cy="318" r="2.5" fill="rgba(198,187,245,0.65)" />
+            <circle cx="152" cy="402" r="2.5" fill="rgba(255,255,255,0.35)" />
+          </svg>
+
+          <!-- Main Storefront Frame -->
+          <div class="storefront-card">
+            <img src="assets/storefront.jpg" alt="UONEX illuminated physical retail storefront at evening" class="storefront-img" />
+            <div class="storefront-vignette"></div>
+          </div>
+
+          <!-- Top-right Lime Pin Badge -->
+          <div class="float-pin" aria-hidden="true">
+            <svg width="26" height="32" viewBox="0 0 26 32" fill="none">
+              <path d="M13 0C5.82 0 0 5.82 0 13C0 22.15 13 32 13 32C13 32 26 22.15 26 13C26 5.82 20.18 0 13 0Z" fill="#d9ff3b"/>
+              <circle cx="13" cy="12.5" r="4.8" fill="#19182b"/>
+            </svg>
+          </div>
+
+          <!-- Floating Sneaker In-Stock Pill -->
+          <div class="float-card float-stock">
+            <div class="float-stock-thumb">
+              <img src="assets/sneaker.jpg" alt="White running sneaker" />
+            </div>
+            <div class="float-stock-info">
+              <strong>In stock</strong>
+              <span>3 km away</span>
+            </div>
+            <button type="button" class="float-stock-arrow" aria-label="View sneaker availability">
+              &rarr;
+            </button>
+          </div>
+
+          <!-- Floating Headphones Card -->
+          <div class="float-card float-tile float-headphones">
+            <img src="assets/headphones.jpg" alt="Wireless matte black headphones" />
+          </div>
+
+          <!-- Floating Armchair Card -->
+          <div class="float-card float-tile float-armchair">
+            <img src="assets/armchair.jpg" alt="Modern lavender accent armchair" />
+          </div>
+
+          <!-- Floating Laptop Card -->
+          <div class="float-card float-tile float-laptop">
+            <img src="assets/laptop.jpg" alt="Sleek silver laptop" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Combined Full-Screen Band: Our Thesis + Our Belief -->
+    <div class="thesis-belief-band">
+      <!-- Our Thesis Section -->
+      <section class="thesis section-cream" id="thesis">
+      <div class="container thesis-grid">
+        <div class="thesis-left reveal">
+          <p class="eyebrow eyebrow-blue">OUR THESIS</p>
+          <h2 class="section-heading">
+            Shopping in India is still physical — and it deserves a data layer built for it.
+          </h2>
+          <p class="thesis-note">
+            E-commerce moved long-tail convenience online. It never solved the fashion you want to feel, the electronics you want to demo, the jewelry you want to verify.
+          </p>
+        </div>
+
+        <div class="thesis-right reveal">
+          <p class="thesis-body">
+            India still shops in stores — hundreds of thousands of them. But the digital experience of discovering those stores is broken: map directories that don’t know what’s inside, aggregators that return irrelevant results, and ad-driven catalogues that influence the highest bidder.
+          </p>
+          <p class="thesis-body">
+            UONEX exists because physical retail deserves its own data layer — live, intent-aware, and trust-verified.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Belief Section -->
+    <section class="belief section-dark">
+      <div class="container belief-inner reveal">
+        <p class="eyebrow eyebrow-lime">OUR BELIEF</p>
+        <blockquote class="belief-quote">
+          We are not trying to win e-commerce. We are building the infrastructure for the shopping that <span class="text-lime">never went online — and never should.</span>
+        </blockquote>
+      </div>
+        <div class="belief-horizon" aria-hidden="true"></div>
+      </section>
+    </div>
+
+    <!-- The Sanskrit Philosophy Section -->
+    <section class="philosophy section-cream" id="philosophy">
+      <div class="container">
+        <div class="philosophy-top">
+          <div class="philosophy-intro reveal">
+            <p class="eyebrow eyebrow-blue">THE SANSKRIT PHILOSOPHY</p>
+            <h2 class="section-heading">
+              Why some internal systems carry Sanskrit names.
+            </h2>
+            <p class="philosophy-copy">
+              Most engineering names describe what a thing does. Sanskrit names describe what a thing is for — so responsibility stays legible long after the original team has moved on, and Indian context stays at the core citizen in how we build.
+            </p>
+          </div>
+
+          <div class="sanskrit-stack reveal" aria-hidden="true">
+            <div class="stack-tile stack-back-1"></div>
+            <div class="stack-tile stack-back-2"></div>
+            <div class="stack-tile stack-front">
+              <span>सं</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="philosophy-grid">
+          <!-- Raksha -->
+          <article class="phil-card reveal">
+            <div class="phil-card-head">
+              <div>
+                <h3>Raksha</h3>
+                <span class="phil-role">PROTECTION</span>
+              </div>
+              <span class="phil-devanagari" lang="sa">रक्षा</span>
+            </div>
+            <div class="phil-card-body">
+              <p>Identity and trust — the layer between who someone is and what they can reach.</p>
+              <svg class="phil-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M32 6L52 14V31C52 44.5 43.2 54.4 32 58C20.8 54.4 12 44.5 12 31V14L32 6Z"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Nidhi -->
+          <article class="phil-card reveal">
+            <div class="phil-card-head">
+              <div>
+                <h3>Nidhi</h3>
+                <span class="phil-role">TREASURE</span>
+              </div>
+              <span class="phil-devanagari" lang="sa">निधि</span>
+            </div>
+            <div class="phil-card-body">
+              <p>The commerce entity graph: stores, brands, products, and the relationships between them.</p>
+              <svg class="phil-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 22H50L46 56H18L14 22Z"/>
+                <path d="M23 22V16C23 11.0294 27.0294 7 32 7C36.9706 7 41 11.0294 41 16V22"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Drishti -->
+          <article class="phil-card reveal">
+            <div class="phil-card-head">
+              <div>
+                <h3>Drishti</h3>
+                <span class="phil-role">VISION</span>
+              </div>
+              <span class="phil-devanagari" lang="sa">दृष्टि</span>
+            </div>
+            <div class="phil-card-body">
+              <p>The discovery layer — conversational search and intent resolution.</p>
+              <svg class="phil-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 32C12 19 21 13 32 13C43 13 52 19 59 32C52 45 43 51 32 51C21 51 12 45 5 32Z"/>
+                <circle cx="32" cy="32" r="9"/>
+                <circle cx="32" cy="32" r="3" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Setu -->
+          <article class="phil-card reveal">
+            <div class="phil-card-head">
+              <div>
+                <h3>Setu</h3>
+                <span class="phil-role">BRIDGE</span>
+              </div>
+              <span class="phil-devanagari" lang="sa">सेतु</span>
+            </div>
+            <div class="phil-card-body">
+              <p>The enrichment pipeline — AI processing and semantic understanding of the catalog.</p>
+              <svg class="phil-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="32,7 54,19 54,45 32,57 10,45 10,19"/>
+                <polyline points="10,19 32,31 54,19"/>
+                <line x1="32" y1="31" x2="32" y2="57"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Kriya -->
+          <article class="phil-card reveal">
+            <div class="phil-card-head">
+              <div>
+                <h3>Kriya</h3>
+                <span class="phil-role">ACTION</span>
+              </div>
+              <span class="phil-devanagari" lang="sa">क्रिया</span>
+            </div>
+            <div class="phil-card-body">
+              <p>The action engine — holds, reservations and purchase channel actions.</p>
+              <svg class="phil-icon" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+                <rect x="12" y="34" width="10" height="22" rx="5"/>
+                <rect x="27" y="22" width="10" height="34" rx="5"/>
+                <rect x="42" y="10" width="10" height="46" rx="5"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Smriti -->
+          <article class="phil-card reveal">
+            <div class="phil-card-head">
+              <div>
+                <h3>Smriti</h3>
+                <span class="phil-role">MEMORY</span>
+              </div>
+              <span class="phil-devanagari" lang="sa">स्मृति</span>
+            </div>
+            <div class="phil-card-body">
+              <p>User intelligence — affinities, preferences and taste never said.</p>
+              <svg class="phil-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="32" cy="21" r="11"/>
+                <path d="M12 56C12 45 21 38 32 38C43 38 52 45 52 56"/>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Team Section -->
+    <section class="team section-dark" id="team">
+      <div class="container">
+        <div class="team-header reveal">
+          <div>
+            <p class="eyebrow eyebrow-lime">THE TEAM</p>
+            <h2 class="section-heading text-white">Who’s building this.</h2>
+          </div>
+          <p class="team-subtitle">
+            A growing team across engineering, data, operations and design — shipping the discovery layer every week.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card reveal">
+            <div class="team-card-top">
+              <div>
+                <h3>Chandrasekara Reddy</h3>
+                <span class="team-role">FOUNDER &amp; CEO</span>
+              </div>
+              <span class="team-badge" aria-hidden="true">
+                <span class="team-dot"></span>
+              </span>
+            </div>
+            <p class="team-bio">
+              Building the infrastructure UONEX runs on — identity, discovery, and the commerce graph that connects intent to live retail reality.
+            </p>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-card-top">
+              <div>
+                <h3>Neeraja G</h3>
+                <span class="team-role">CO-FOUNDER &amp; CHIEF GROWTH OFFICER</span>
+              </div>
+              <a href="#say-hello" class="team-badge team-badge-link" aria-label="Connect with Neeraja G">
+                &#8599;
+              </a>
+            </div>
+            <p class="team-bio">
+              Leading the growth engine — retailer and brand partnerships, go-to-market and the commercial motion behind every store that lights up on the platform.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Company Section -->
+    <section class="company section-cream" id="company">
+      <div class="container company-grid">
+        <div class="company-left reveal">
+          <p class="eyebrow eyebrow-blue">THE COMPANY</p>
+          <h2 class="section-heading">
+            Based in Bangalore.<br />
+            Live across India.
+          </h2>
+        </div>
+
+        <div class="company-stats reveal">
+          <div class="stat-item">
+            <span class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M3 21V7l6-4 6 4v14h-4v-5H7v5H3zm14 0V11h4v10h-4zm-8-9h2v-2H9v2zm0-4h2V6H9v2z"/>
+              </svg>
+            </span>
+            <div>
+              <span class="stat-label">LEGAL ENTITY</span>
+              <strong>UO Tech Private Limited</strong>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <span class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+              </svg>
+            </span>
+            <div>
+              <span class="stat-label">HEADQUARTERS</span>
+              <strong>Bangalore, India</strong>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <span class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M4 21V4h10v6h6v11h-6v-4h-4v4H4zm3-13v2h2V8H7zm0 4v2h2v-2H7zm4-4v2h2V8h-2zm4 4v2h2v-2h-2z"/>
+              </svg>
+            </span>
+            <div>
+              <span class="stat-label">PRESENCE</span>
+              <strong>1000+ stores across India</strong>
+            </div>
+          </div>
+
+          <div class="stat-item">
+            <span class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+              </svg>
+            </span>
+            <div>
+              <span class="stat-label">COVERAGE</span>
+              <strong>5M+ SKUs · 1000+ Pin codes</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Say Hello / App Download Banner -->
+    <section class="say-hello section-dark" id="say-hello">
+      <div class="container say-hello-grid">
+        <div class="phone-showcase reveal">
+          <div class="lime-spotlight" aria-hidden="true"></div>
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="app-map-bg">
+                <svg class="map-grid-lines" viewBox="0 0 240 160" fill="none" aria-hidden="true">
+                  <path d="M0 40 L240 20 M0 90 L240 120 M60 0 L40 160 M150 0 L175 160 M210 0 L195 160" stroke="rgba(255,255,255,0.08)" stroke-width="2" />
+                  <path d="M10 130 Q 110 70 230 50" stroke="rgba(217,255,59,0.28)" stroke-width="2" stroke-dasharray="4 4"/>
+                </svg>
+                <div class="map-pin-pulse">
+                  <svg width="24" height="30" viewBox="0 0 26 32" fill="none">
+                    <path d="M13 0C5.82 0 0 5.82 0 13C0 22.15 13 32 13 32C13 32 26 22.15 26 13C26 5.82 20.18 0 13 0Z" fill="#d9ff3b"/>
+                    <circle cx="13" cy="12.5" r="4.8" fill="#19182b"/>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="app-cards">
+                <div class="app-item-card">
+                  <img src="assets/sneaker.jpg" alt="Sneaker listing" />
+                  <div>
+                    <strong>Air Runner</strong>
+                    <span>In stock · 3 km away</span>
+                  </div>
+                  <span class="app-item-arrow">&rarr;</span>
+                </div>
+                <div class="app-item-card">
+                  <img src="assets/headphones.jpg" alt="Headphones listing" />
+                  <div>
+                    <strong>Studio ANC</strong>
+                    <span>Available nearby</span>
+                  </div>
+                  <span class="app-item-arrow">&rarr;</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="say-hello-copy reveal">
+          <p class="eyebrow eyebrow-lime">SAY HELLO</p>
+          <h2 class="section-heading text-white">
+            Building the discovery layer<br />
+            for physical retail.
+          </h2>
+          <p class="say-hello-subtitle">
+            Partner with us, write about us, or come build it. We respond the same business day.
+          </p>
+          <div class="store-badges">
+            <a href="#say-hello" class="store-badge" aria-label="Download on the App Store">
+              <svg width="18" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.83 1.14-1.98 1.01-3.13-.98.04-2.16.65-2.86 1.48-.62.72-1.17 1.89-1.02 3.02 1.09.08 2.2-.55 2.87-1.37z"/>
+              </svg>
+              <span>
+                <small>Download on the</small>
+                <strong>App Store</strong>
+              </span>
+            </a>
+
+            <a href="#say-hello" class="store-badge" aria-label="Get it on Google Play">
+              <svg width="18" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.99 1.99 0 0 1-.61-1.439V3.253c0-.553.226-1.055.61-1.439zm1.425-.86l11.27 6.494-2.838 2.838L5.035.954zm0 22.092l8.432-9.332 2.838 2.838-11.27 6.494zM17.34 8.043l3.188 1.838c1.196.689 1.196 2.419 0 3.108l-3.188 1.838-3.095-3.095 3.095-3.689z"/>
+              </svg>
+              <span>
+                <small>GET IT ON</small>
+                <strong>Google Play</strong>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer section-dark">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-tagline">
+            The discovery layer for physical retail — know what’s actually on the shelf, in the store near you.
+          </p>
+          <p class="footer-sub">Live across India · 1000+ stores &amp; counting.</p>
+          <ul class="footer-contact">
+            <li>+91 95152 00160</li>
+            <li><a href="mailto:hello@uonex.in">hello@uonex.in</a></li>
+            <li>Bangalore, India</li>
+          </ul>
+          <div class="footer-socials" aria-label="Social links">
+            <a href="#top" aria-label="X">𝕏</a>
+            <a href="#top" aria-label="Instagram">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle>
+              </svg>
+            </a>
+            <a href="#top" aria-label="LinkedIn">in</a>
+          </div>
+          <div class="footer-app-label">GET THE APP</div>
+          <div class="store-badges store-badges-sm">
+            <a href="#say-hello" class="store-badge">
+              <span><strong>App Store</strong></span>
+            </a>
+            <a href="#say-hello" class="store-badge">
+              <span><strong>Google Play</strong></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>PLATFORM</h4>
+          <a href="#thesis">Discover</a>
+          <a href="#company">Brands</a>
+          <a href="#company">Stores</a>
+          <a href="#say-hello">Maps</a>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>SOLUTIONS</h4>
+          <a href="#say-hello">For Business</a>
+          <a href="#say-hello">Inquiries</a>
+          <a href="#say-hello">Partnerships</a>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>COMPANY</h4>
+          <a href="#about">About</a>
+          <a href="#team">Team</a>
+          <a href="#team">Careers</a>
+          <a href="#say-hello">Press</a>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>LEGAL</h4>
+          <a href="#top">Privacy</a>
+          <a href="#top">Cookies</a>
+          <a href="#top">Terms</a>
+          <a href="#top">Refund Policy</a>
+          <a href="#top">Merchant Terms</a>
+        </div>
+      </div>
+
+      <div class="footer-wordmark-wrap" aria-hidden="true">
+        <span class="footer-wordmark">UONEX<span class="logo-dot">.</span></span>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 UO Tech Private Limited. All rights reserved.</span>
+        <span>Built in Bangalore</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Subtle Search Overlay -->
+  <div class="search-dialog-backdrop" id="search-modal" hidden>
+    <div class="search-dialog" role="dialog" aria-modal="true" aria-label="Search UONEX">
+      <div class="search-dialog-header">
+        <input type="search" placeholder="Search stores, brands, or products near you..." id="search-input" />
+        <button type="button" class="search-close" id="search-close" aria-label="Close search">&times;</button>
+      </div>
+      <div class="search-suggestions">
+        <span class="search-label">Quick jumps</span>
+        <a href="#thesis" class="search-chip">Our Thesis</a>
+        <a href="#philosophy" class="search-chip">Sanskrit Philosophy</a>
+        <a href="#team" class="search-chip">Leadership Team</a>
+        <a href="#company" class="search-chip">Bangalore HQ</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
